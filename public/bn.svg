@@ -1,0 +1,42 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo Dark Premium -->
+  <rect width="512" height="512" rx="120" fill="#050505"/>
+  
+  <!-- Borda Translúcida -->
+  <rect x="4" y="4" width="504" height="504" rx="116" stroke="rgba(255, 255, 255, 0.05)" stroke-width="8"/>
+  
+  <!-- Brilho Âmbar Difuso (Fundo) -->
+  <circle cx="256" cy="316" r="140" fill="#F59E0B" filter="blur(90px)" opacity="0.15"/>
+
+  <!-- Definição do Gradiente Âmbar da base do B -->
+  <defs>
+    <linearGradient id="amber-grad" x1="116" y1="256" x2="250" y2="362" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+
+  <!-- === LETRA B === -->
+  <g>
+    <!-- Coluna principal do "B" -->
+    <rect x="92" y="150" width="48" height="212" rx="24" fill="#FFFFFF" />
+    
+    <!-- Loop Superior do "B" -->
+    <path d="M 116 150 h 60 a 53 53 0 0 1 0 106 h -60" fill="none" stroke="#FFFFFF" stroke-width="48" stroke-linecap="round" />
+    
+    <!-- Loop Inferior do "B" (Âmbar) -->
+    <path d="M 116 256 h 70 a 53 53 0 0 1 0 106 h -70" fill="none" stroke="url(#amber-grad)" stroke-width="48" stroke-linecap="round" />
+  </g>
+
+  <!-- === LETRA N === -->
+  <g>
+    <!-- Coluna Esquerda do "N" -->
+    <rect x="272" y="150" width="48" height="212" rx="24" fill="#FFFFFF" />
+    
+    <!-- Linha Diagonal do "N" -->
+    <path d="M 296 174 L 396 338" stroke="#FFFFFF" stroke-width="48" stroke-linecap="round" />
+    
+    <!-- Coluna Direita do "N" -->
+    <rect x="372" y="150" width="48" height="212" rx="24" fill="#FFFFFF" />
+  </g>
+</svg>
